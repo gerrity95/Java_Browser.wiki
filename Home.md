@@ -5,16 +5,14 @@
 **Current features**
 
 * Search bar where you can search through the exact URL
-* Load button which loads the URL from the address bar
+* Load button which loads the URL from the address bar (changed to a right arrow now)
 * Progress bar which shows the progress regarding the loading of the page
 * The search will be carried out if the user presses enter
 * When the URL has finished loading, reset the progress bar back to null
 
 **Desired Features**
-* The search will be carried out if the user presses enter
-* When the URL has finished loading, reset the progress bar back to null
+
 * Assign a preferred minimum width and height which will be the default when the program runs
-* Add a method for creating the ‘HBox’
 * Give a list of useful options when the user right clicks (context menu) ‘javafx WebView right click’
 * Allow downloads through the browser
 * View PDFs in the browser (Currently when trying, the worker state is = ‘cancelled’)
