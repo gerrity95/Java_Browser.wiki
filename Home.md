@@ -1,6 +1,6 @@
 ## Welcome to the Java_Browser wiki!
 
-### A simple web browser that will allow me to search through pages on the internet
+### A simple web browser that will allow the user to search through pages on the internet
 
 **Current features**
 
