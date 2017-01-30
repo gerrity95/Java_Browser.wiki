@@ -10,21 +10,20 @@
 * The search will be carried out if the user presses enter
 * When the URL has finished loading, reset the progress bar back to null
 * When the user clicks the back arrow, it will bring them to the previous page
+* The user does not have to type in the exact URL, (i.e. http:// is automatically generated)
+* An error message is provided to the user if the URL is incorrect
 
 
 **Desired Features**
 
-* Assign a preferred minimum width and height which will be the default when the program runs
 * Give a list of useful options when the user right clicks (context menu) ‘javafx WebView right click’
 * Allow downloads through the browser
 * Add a history feature that outputs the pages a user has visited in the current session (webEngine.getHistory(), webHistory()) 
-* Increase Width of address bar
 * View PDFs in the browser (Currently when trying, the worker state is = ‘cancelled’)
 * Allow video playback through the browser
 * Allow interaction with buttons etc. on web pages (example, where it doesn’t work is logging in with Netflix
 * Keyboard shortcuts that link to different features
 * When the browser opens, make it go full screen
-* The user does not have to type in the exact URL, (i.e. http:// is automatically generated, check against possible different domain suffixes)
 * An error message is provided to the user if the URL is incorrect
 * Add a home page. This page will contain a directory of all frequently used links
 * Create a homepage that will pull URLs from a CSV file and output them (Probably a simple html page or PHP)
