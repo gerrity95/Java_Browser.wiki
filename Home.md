@@ -30,3 +30,7 @@
 * Add a feature that allows the user to add the given link to the home directory
 * Create a button that saves the URL into the homepage
 * Allow for more than one page to be open at once, i.e. tabs
+* Add a cancel button so the user can stop loading a URL (see Worker.State.CANCELLED)
+* Allow the user to reload the current URL
+* Add a home button that brings the user back to the homepage
+
