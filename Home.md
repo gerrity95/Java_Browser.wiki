@@ -36,4 +36,5 @@
 * Allow the user to reload the current URL (reload button)
 * Add a home button that brings the user back to the homepage
 * The Browser auto-opens on to the custom homepage (Likely just a page on a local server)
+* Create a settings page, allowing the user to configure some settings in the browser
 
