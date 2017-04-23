@@ -13,6 +13,11 @@
 * The front arrow brings the user to the URL types in the address bar
 * The user does not have to type in the exact URL, (i.e. http:// is automatically generated)
 * An error message is provided to the user if the URL is incorrect (currently redirects the user to a page on a local server)
+* Add a home page. This page will contain a directory of all frequently used links (most likely a page sitting on a local server)
+* Allow the user to reload the current URL (reload button)
+* Add a home button that brings the user back to the homepage
+* The Browser auto-opens on to the custom homepage (Likely just a page on a local server)
+* Create a button that saves the URL into the homepage (Kind of like a bookmarks feature) - Currently a work in progress but the functionality is working
 
 
 **Desired Features**
@@ -25,11 +30,9 @@
 * Allow interaction with buttons etc. on web pages (example, where it doesn’t work is logging in with Netflix
 * Keyboard shortcuts that link to different features
 * When the browser opens, make it go full screen
-* Add a home page. This page will contain a directory of all frequently used links (most likely a page sitting on a local server)
-* Create a homepage that will pull URLs from a CSV file and output them (Probably a simple html page or PHP)
 * Create a button that saves the URL into the homepage (Kind of like a bookmarks feature)
 * Allow for more than one page to be open at once, i.e. tabs
-* Add a cancel button so the user can stop loading a URL (see Worker.State.CANCELLED)
+* Add a cancel button so the user can stop loading an URL (see Worker.State.CANCELLED)
 * Allow the user to reload the current URL (reload button)
 * Add a home button that brings the user back to the homepage
 * The Browser auto-opens on to the custom homepage (Likely just a page on a local server)
