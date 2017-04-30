@@ -1,6 +1,8 @@
 ## Welcome to the Java_Browser wiki!
 
-### A simple web browser that will allow the user to search through pages on the internet
+### A simple JavaFX web browser that will allow the user to search through pages on the Internet
+
+### If you would like to help on work on this project please feel free to contact me.
 
 **Current features**
 
@@ -22,6 +24,7 @@
 
 **Desired Features**
 
+* Save all command line output into a separate log file stored locally
 * Give a list of useful options when the user right clicks (context menu) ‘javafx WebView right click’
 * Allow downloads through the browser
 * Add a history feature that outputs the pages a user has visited in the current session (webEngine.getHistory(), webHistory()) 
